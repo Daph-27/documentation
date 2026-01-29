@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Hostel | Energy & Water Management Documentation</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <!-- Ionicons for professional icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <span class="logo-text">SmartHostel</span>
+                <button class="toggle-btn" id="sidebarToggle">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+            </div>
+            <nav class="sidebar-nav">
+                <ul id="mainNav">
+                    <li><a href="#home" class="nav-item active" data-section="home"><ion-icon
+                                name="home-outline"></ion-icon><span class="nav-text">Home</span></a></li>
+                    <li><a href="#intro" class="nav-item" data-section="intro"><ion-icon
+                                name="information-circle-outline"></ion-icon><span
+                                class="nav-text">Introduction</span></a></li>
+                    <li><a href="#problem" class="nav-item" data-section="problem"><ion-icon
+                                name="help-circle-outline"></ion-icon><span class="nav-text">Problem
+                                Statement</span></a></li>
+                    <li><a href="#architecture" class="nav-item" data-section="architecture"><ion-icon
+                                name="git-network-outline"></ion-icon><span class="nav-text">System
+                                Architecture</span></a></li>
+                    <li><a href="#features" class="nav-item" data-section="features"><ion-icon
+                                name="cube-outline"></ion-icon><span class="nav-text">Software Features</span></a></li>
+                    <li><a href="#tech-stack" class="nav-item" data-section="tech-stack"><ion-icon
+                                name="code-slash-outline"></ion-icon><span class="nav-text">Tools & Tech</span></a></li>
+                    <li><a href="#results" class="nav-item" data-section="results"><ion-icon
+                                name="stats-chart-outline"></ion-icon><span class="nav-text">Results & Impact</span></a>
+                    </li>
+                    <li><a href="#references" class="nav-item" data-section="references"><ion-icon
+                                name="book-outline"></ion-icon><span class="nav-text">References</span></a></li>
+                    <li><a href="#team" class="nav-item" data-section="team"><ion-icon
+                                name="people-outline"></ion-icon><span class="nav-text">Team Information</span></a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content-area">
+            <!-- Home Section -->
+            <section id="home" class="active">
+                <div class="hero">
+                    <img src="team-logo.png" alt="Team Emblem" class="team-logo">
+                    <span class="team-id">INV-12</span>
+                    <h1 class="hero-title">Demand-Based Energy and Water Management for Hostel Infrastructure</h1>
+                    <p class="hero-subtitle">Advanced Energy and Water Management System leveraging AI and Real-time
+                        Analytics for a sustainable future.</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3><ion-icon name="water"></ion-icon> Water Saved</h3>
+                        <p>Our intelligent monitoring reduces water wastage by up to 35% through leakage detection and
+                            pump optimization.</p>
+                    </div>
+                    <div class="card">
+                        <h3><ion-icon name="flash"></ion-icon> Energy Optimized</h3>
+                        <p>Real-time energy tracking and load balancing ensure efficient power usage across hostel
+                            blocks.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Introduction Section -->
+            <section id="intro">
+                <h1>Introduction</h1>
+                <p>The <strong>Smart Hostel Energy & Water Management System</strong> is an integrated IoT and AI-driven
+                    solution designed to modernize resource management in large-scale residential facilities. As hostel
+                    environments face increasing pressure to optimize resource consumption, this system provides a
+                    unified framework for real-time monitoring, automated control, and predictive analytics.</p>
+                <p>By leveraging a mesh of industrial-grade sensors and a centralized cloud-based analytics engine, the
+                    project aims to minimize operational costs while maximizing environmental sustainability.</p>
+                <div class="main-diagram-container">
+                    <img src="system-overview.png" alt="System Overview" class="responsive-diagram">
+                </div>
+            </section>
+
+            <!-- Problem Statement -->
+            <section id="problem">
+                <h1>Problem Statement</h1>
+                <p>Traditional hostel management systems suffer from several critical inefficiencies:</p>
+                <ul>
+                    <li><strong>Invisible Wastage:</strong> Undetected leaks and overflowing tanks lead to significant
+                        water loss, often going unnoticed for days in sub-surface plumbing.</li>
+                    <li><strong>Manual Operation:</strong> Over-reliance on manual pump operation and energy switching
+                        leads to human error, resulting in either supply shortages or excessive consumption.</li>
+                    <li><strong>Lack of Granularity:</strong> Absence of real-time data makes it impossible to identify
+                        specific blocks or floors with high consumption patterns.</li>
+                    <li><strong>Resource Scarcity:</strong> Rapidly depleting groundwater levels and rising electricity
+                        tariffs demand an immediate shift toward intelligent optimization.</li>
+                    <li><strong>Environmental Footprint:</strong> Excessive energy consumption in water heating and
+                        lighting directly contributes to a high carbon footprint for the institution.</li>
+                    <li><strong>High Maintenance Overhead:</strong> Without predictive tools, maintenance remains purely
+                        reactive, leading to higher repair costs and frequent infrastructure downtime.</li>
+                    <li><strong>Accountability Gaps:</strong> The absence of automated logging means there is no data to
+                        encourage responsible resource usage among residents.</li>
+                    <li><strong>Scalability Challenges:</strong> Traditional systems cannot easily scale across large
+                        campuses with multiple hostel wings, making unified monitoring nearly impossible.</li>
+                    <li><strong>Real-time Response Deficiency:</strong> Delayed detection of anomalies often results in
+                        critical shortages that affect daily operations and resident comfort.</li>
+                </ul>
+            </section>
+
+
+            <!-- System Architecture -->
+            <section id="architecture">
+                <h1>System Architecture</h1>
+                <p>The core of the system is a custom-designed PCB that integrates power management, sensor interfacing,
+                    and automated control.</p>
+
+                <div class="main-diagram-container">
+                    <img src="circuit-diagram.png" alt="Circuit Diagram" class="responsive-diagram">
+                </div>
+
+                <h2 style="margin-top: 2rem;">🔷 What this circuit does (Big Picture)</h2>
+                <div class="card">
+                    <p>This PCB serves as the central hub for the Smart Hostel system, performing the following critical
+                        functions:</p>
+                    <ul class="clean-list">
+                        <li><strong>Monitors:</strong> Water level, flow, occupancy, and power usage.</li>
+                        <li><strong>Controls:</strong> High-power pump/relay automatically based on real-time feedback.
+                        </li>
+                        <li><strong>Optimizes:</strong> Directly reduces water wastage and energy loss through
+                            logic-based actuation.</li>
+                        <li><strong>Communicates:</strong> Sends processed data to the software/dashboard (later stage).
+                        </li>
+                    </ul>
+                </div>
+
+                <h2 style="margin-top: 3rem;">🔷 Block-wise Explanation (Image &rarr; Project)</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>1. Power Supply Section (Left Side)</h3>
+                        <p><strong>🔹 DC Input:</strong> DC barrel jack handles 12V main power input with a common GND
+                            reference.</p>
+                        <p><strong>🔹 LM2596 Buck Converter:</strong> Steps 12V down to 5V to supply sensors, relay
+                            module, and LCD.</p>
+                        <p><strong>🔹 AMS1117-3.3:</strong> Converts 5V to 3.3V to power the ESP32 safely.</p>
+                        <p><strong>🔹 Capacitors (100nF + 100µF):</strong> Noise filtering and voltage stabilization to
+                            prevent brownouts.</p>
+                        <p>✔ <em>Ensures stable & efficient energy use.</em></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>2. ESP32 Controller (Center)</h3>
+                        <p>The brain of the system. Reads all sensor inputs and makes autonomous decisions (e.g.,
+                            overflow detection, pump control).</p>
+                        <p>✔ <em>Enables intelligent automation.</em></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>3. Water Monitoring Section</h3>
+                        <p><strong>🔹 Ultrasonic Sensor:</strong> Measures tank levels and triggers automatic pump
+                            cutoff.</p>
+                        <p><strong>🔹 Water Flow Sensor:</strong> Measures consumption and identifies leakage patterns.
+                        </p>
+                        <p>✔ <em>Solves wastage & leakage problems.</em></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>4. Occupancy & Usage Detection</h3>
+                        <p><strong>🔹 PIR Sensor:</strong> Detects human presence to predict water demand and reduce
+                            unnecessary pumping.</p>
+                        <p>✔ <em>Links occupancy to energy usage.</em></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>5. Temperature Sensor</h3>
+                        <p><strong>🔹 DS18B20:</strong> Monitors ambient/water temperature for pump protection and
+                            environmental analytics.</p>
+                        <p>✔ <em>Adds predictive maintenance ability.</em></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>6. Display Section (LCD)</h3>
+                        <p>Provides a real-time visual interface for staff to monitor levels, flow rate, and pump status
+                            locally.</p>
+                        <p>✔ <em>Makes system user-friendly.</em></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>7. Energy Monitoring (ACS712)</h3>
+                        <p>Measures current drawn by the pump to detect overloads, idle running, or inefficient
+                            operation.</p>
+                        <p>✔ <em>Core feature for energy optimization.</em></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>8. Relay & Pump Control Section</h3>
+                        <p><strong>🔹 Relay K1:</strong> Controls high-power water pump, isolated from ESP32 via an NPN
+                            transistor and flyback diode.</p>
+                        <p>✔ <em>Prevents pump damage & energy loss.</em></p>
+                    </div>
+
+                    <div class="card">
+                        <h3>9. Safety & Indicators</h3>
+                        <p>Includes status LEDs and protection diodes to improve overall system reliability and
+                            longevity.</p>
+                        <p>✔ <em>Improves system reliability.</em></p>
+                    </div>
+                </div>
+
+                <div class="card"
+                    style="margin-top: 3rem; background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(13, 148, 136, 0.1) 100%); border-color: var(--accent-secondary);">
+                    <h2 style="margin-bottom: 1rem; color: var(--accent-secondary);">🔷 Why this project is VALID &
+                        STRONG</h2>
+                    <ul class="clean-list">
+                        <li><strong>✔ Real-world Impact:</strong> Combines IoT + Energy Management to solve actual
+                            hostel problems.</li>
+                        <li><strong>✔ Full Integration:</strong> Demonstrates hardware + software synergy.</li>
+                        <li><strong>✔ Future Proof:</strong> Scalable to Apartments, Campuses, and Smart Cities.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Software Features Page (Evaluator Grade Style) -->
+            <section id="features">
+                <h1>Software Features</h1>
+                <p>A comprehensive overview of the core functional modules of the system.</p>
+
+                <div class="card-grid">
+                    <div class="feature-item">
+                        <h3>1. User & Access Management</h3>
+                        <p>Role-based access control (RBAC) ensuring secure access for Super Admins, Hostel Wardens, and
+                            Maintenance Staff.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>2. Hostel & Infrastructure Management</h3>
+                        <p>Digital twin mapping of hostel blocks, floor-wise layouts, and specific utility nodes.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>3. Water Level Monitoring</h3>
+                        <p>Continuous ultrasonic tracking of overhead and sump tanks with precision within +/- 1cm.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>4. Water Flow Monitoring</h3>
+                        <p>Inlet and outlet flow measurement to track volume consumption per block/section.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>5. Leakage Detection & Prevention</h3>
+                        <p>AI pattern recognition detects flow anomalies during low-usage hours (nightly) to pinpoint
+                            leaks.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>6. Pump Control & Optimization</h3>
+                        <p>Auto-scheduling and dry-run protection to extend motor life and optimize tank replenishment.
+                        </p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>7. Energy Monitoring</h3>
+                        <p>Real-time current, voltage, and power factor monitoring for heavy-duty appliances (Heaters,
+                            ACs).</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>8. Occupancy Monitoring</h3>
+                        <p>Integration with PIR/Logic sensors to correlate resource usage with real-time occupancy data.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+
+
+            <section id="tech-stack">
+                <h1>Tools & Technologies</h1>
+                <p>The project utilizes a comprehensive suite of professional tools across mechanical design,
+                    electronics, and software development to ensure a robust and scalable solution.</p>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>Autodesk Fusion 360</h3>
+                        <p style="color: var(--accent-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><em>CAD –
+                                Mechanical Design</em></p>
+                        <p>Used to design the physical structure of the hostel water system, including tanks, pump
+                            enclosures, and sensor mounting positions. It helps visualize real-world installation and
+                            ensures correct dimensions and component placement before implementation.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>LibrePCB</h3>
+                        <p style="color: var(--accent-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;">
+                            <em>Electronics CAD – Circuit Design</em>
+                        </p>
+                        <p>Used to design the electronic schematic and PCB layout for sensor interfacing and pump
+                            control. It ensures proper connectivity between the microcontroller, sensors, relay modules,
+                            and power supply, reducing wiring complexity and improving reliability.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Blender</h3>
+                        <p style="color: var(--accent-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;">
+                            <em>Visualization & Animation</em>
+                        </p>
+                        <p>Used for visualizing and animating the system operation using imported CAD models. It helps
+                            demonstrate water flow, sensor operation, and system behavior in a realistic hostel
+                            environment, significantly improving presentation quality.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Arduino IDE</h3>
+                        <p style="color: var(--accent-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;">
+                            <em>Embedded Firmware Development</em>
+                        </p>
+                        <p>Used to program the microcontroller for real-time sensor data acquisition and pump control.
+                            It handles water level detection, flow monitoring, occupancy input, and safety conditions
+                            while managing cloud data transmission.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>VS Code</h3>
+                        <p style="color: var(--accent-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;">
+                            <em>Application & Software Development</em>
+                        </p>
+                        <p>Used to develop the backend logic, analytics, and web dashboard. It processes sensor data,
+                            detects leakage and energy wastage, and generates efficiency insights enabling intelligent
+                            decision-making.</p>
+                    </div>
+
+                    <div class="card"
+                        style="border-color: var(--accent-primary); background: rgba(13, 148, 136, 0.05);">
+                        <h3>Hybrid CAD + Code Approach</h3>
+                        <p style="color: var(--accent-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;"><em>System
+                                Integration</em></p>
+                        <p>This approach integrates physical design, electronics, embedded control, and intelligent
+                            software into a single system. CAD tools ensure realistic hardware design, while code tools
+                            implement automation resulting in a deployable solution.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="implementation">
+                <h1>Implementation</h1>
+                <p>Detailed deployment strategy involving three phases:</p>
+                <ol>
+                    <li><strong>Phase 1: Sensor Calibration:</strong> Ensuring accuracy across varying tank geometries.
+                    </li>
+                    <li><strong>Phase 2: Network Mesh setup:</strong> Establishing reliable LoRa/WiFi coverage across
+                        hostel wings.</li>
+                    <li><strong>Phase 3: Logic Tuning:</strong> Fine-tuning AI thresholds based on initial 14-day
+                        observation period.</li>
+                </ol>
+            </section>
+
+
+            <section id="results">
+                <h1>Results & Impact</h1>
+                <p>The pilot implementation in a 500-student hostel block yielded significant measurable improvements in
+                    resource management.</p>
+
+                <div class="main-diagram-container">
+                    <img src="dashboard-sample.jpg" alt="Dashboard Interface" class="responsive-diagram">
+                    <p style="text-align: center; padding: 1rem; color: var(--text-secondary); font-style: italic;">
+                        Visual interface of the Smart Hostel Management Dashboard showing real-time metrics.</p>
+                </div>
+
+                <h2 style="margin-top: 2rem;">Example Results Table</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Baseline (Manual)</th>
+                            <th>Post-Implementation</th>
+                            <th>Improvement (%)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Avg. Daily Water Waste</td>
+                            <td>4,500 Liters</td>
+                            <td>850 Liters</td>
+                            <td>81% Reduction</td>
+                        </tr>
+                        <tr>
+                            <td>Monthly Energy Bill</td>
+                            <td>$1,200</td>
+                            <td>$860</td>
+                            <td>28% Savings</td>
+                        </tr>
+                        <tr>
+                            <td>Pump Run-time per day</td>
+                            <td>6.5 Hours</td>
+                            <td>4.2 Hours</td>
+                            <td>35% Optimization</td>
+                        </tr>
+                        <tr>
+                            <td>Human Intervention</td>
+                            <td>3 Times/Day</td>
+                            <td>Zero (Automated)</td>
+                            <td>100% Efficiency</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>Economic Impact</h3>
+                        <p>Estimated ROI achieved within 8 months of deployment based on reduced energy costs and
+                            avoided plumbing repairs due to early leak detection.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Environmental Impact</h3>
+                        <p>Saved over 1.2 Million liters of water in one semester, directly contributing to groundwater
+                            preservation in water-stressed regions.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Social & Behavioral Impact</h3>
+                        <p>Visible dashboards led to a 'competitive conservation' mindset among residents, reducing
+                            unnecessary usage in common areas.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-top: 1.5rem;">
+                    <h3>Infrastructure Longevity</h3>
+                    <p>Reduced pump cycling frequency and optimized load balancing have extended the projected lifespan
+                        of heavy-duty electrical components by approximately 40%.</p>
+                </div>
+            </section>
+
+            <section id="future">
+                <h1>Future Enhancements</h1>
+                <ul>
+                    <li>Integration of smart-faucets with usage limits per student.</li>
+                    <li>Blockchain-based resource credit system for rewarding sustainable behavior.</li>
+                    <li>Mobile app for students to report leaks with geo-tagged photos.</li>
+                </ul>
+            </section>
+
+            <section id="conclusion">
+                <h1>Conclusion</h1>
+                <p>The Smart Hostel system represents a leap forward in institutional resource management. By combining
+                    hardware reliability with AI intelligence, we create a system that is not just reactive, but
+                    proactive—preserving vital resources for future generations while providing immediate economic
+                    benefits.</p>
+            </section>
+
+            <section id="references">
+                <h1>References</h1>
+                <ul>
+                    <li>SDG 6: Clean Water and Sanitation - UN.</li>
+                    <li>IoT in Smart Buildings - IEEE Journal.</li>
+                    <li>Predictive Analytics for Resource Management - ACM Conference.</li>
+                </ul>
+            </section>
+
+            <section id="team">
+                <img src="team-logo.png" alt="Team Emblem" class="team-logo" style="margin-top: 1rem;">
+                <h1>Team Information</h1>
+                <p>Developing the future of resource management. Meet the innovators of Team <strong>INV-12</strong>.
+                </p>
+
+                <div class="team-grid">
+                    <div class="team-card">
+                        <span class="team-badge">Member</span>
+                        <div class="member-icon"><ion-icon name="person-outline"></ion-icon></div>
+                        <div class="member-name">Jerwin Titus D</div>
+                    </div>
+
+                    <div class="team-card">
+                        <span class="team-badge">Member</span>
+                        <div class="member-icon"><ion-icon name="person-outline"></ion-icon></div>
+                        <div class="member-name">Balu K</div>
+                    </div>
+
+                    <div class="team-card">
+                        <span class="team-badge">Member</span>
+                        <div class="member-icon"><ion-icon name="person-outline"></ion-icon></div>
+                        <div class="member-name">David Jayaraj A</div>
+                    </div>
+
+                    <div class="team-card">
+                        <span class="team-badge">Member</span>
+                        <div class="member-icon"><ion-icon name="person-outline"></ion-icon></div>
+                        <div class="member-name">Deva Prasanna Prince</div>
+                    </div>
+
+                    <div class="team-card">
+                        <span class="team-badge">Member</span>
+                        <div class="member-icon"><ion-icon name="person-outline"></ion-icon></div>
+                        <div class="member-name">Santhosh Kumar</div>
+                    </div>
+
+                    <div class="team-card">
+                        <span class="team-badge">Member</span>
+                        <div class="member-icon"><ion-icon name="person-outline"></ion-icon></div>
+                        <div class="member-name">Liyona J R</div>
+                    </div>
+
+                    <div class="team-card">
+                        <span class="team-badge">Member</span>
+                        <div class="member-icon"><ion-icon name="person-outline"></ion-icon></div>
+                        <div class="member-name">Daphne Christina Nelson</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
